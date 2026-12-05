@@ -35,8 +35,8 @@ nmap -sCV -p80,3000,8000 --min-rate 5000 172.17.0.2
 wpscan --url http://172.17.0.2/ -e u,p
 ```
 
-![Usuarios identificados](img/02-wpscan-users.png)
-![Plugins identificados](img/03-wpscan-plugins.png)
+![Usuarios identificados](img/02-wpscan-user1.png)
+![Plugins identificados](img/02-wpscan-plugins.png)
 
 - **Usuario identificado:** `admin`
 - **Plugin identificado:** `pie-register` v3.7.1.4 (desactualizado; última estable 3.8.4.9)
